@@ -1,0 +1,73 @@
+---
+layout: default
+title: Topic Index
+permalink: /topic-index/
+---
+{% assign studies = site.studies | sort: "title" %}
+{% assign themes = site.data.themes %}
+<section class="page-head">
+  <div class="wrap">
+    <h1>Topic index</h1>
+    <p>Every study in the library, sorted by theme and by book of the Bible. A study can sit under more than one theme.</p>
+    <div class="book-index" style="margin:18px 0 0">
+      <a class="book-chip" href="#by-theme">By theme</a>
+      <a class="book-chip" href="#by-book">By book</a>
+    </div>
+  </div>
+</section>
+
+<section class="wrap">
+  <h2 class="section-h" id="by-theme">By theme</h2>
+  <div class="topic-cloud">
+    {% for th in themes %}
+      {% assign n = 0 %}
+      {% for s in studies %}{% for t in s.topics %}{% if th.tags contains t %}{% assign n = n | plus: 1 %}{% break %}{% endif %}{% endfor %}{% endfor %}
+      <a class="topic" href="#{{ th.name | slugify }}" style="--w: 3">{{ th.name }} <span>{{ n }}</span></a>
+    {% endfor %}
+  </div>
+
+  {% for th in themes %}
+    {% capture items %}{% for s in studies %}{% assign hit = false %}{% for t in s.topics %}{% if th.tags contains t %}{% assign hit = true %}{% break %}{% endif %}{% endfor %}{% if hit %}<li><a href="{{ s.url | relative_url }}">{{ s.title }}</a><small>{% if s.passage %}{{ s.passage }} · {% endif %}{{ s.type }}</small></li>{% endif %}{% endfor %}{% endcapture %}
+    {% assign n = items | split: "<li>" | size | minus: 1 %}
+    <div class="group" id="{{ th.name | slugify }}">
+      <h3 class="group-h">{{ th.name }} <span>{{ n }}</span></h3>
+      <p style="margin:0 0 10px;color:var(--muted);font-size:.9rem">{{ th.blurb }}</p>
+      <ul class="list">{{ items }}</ul>
+    </div>
+  {% endfor %}
+
+  {% capture more %}{% for s in studies %}{% assign hit = false %}{% for th in themes %}{% for t in s.topics %}{% if th.tags contains t %}{% assign hit = true %}{% break %}{% endif %}{% endfor %}{% if hit %}{% break %}{% endif %}{% endfor %}{% unless hit %}<li><a href="{{ s.url | relative_url }}">{{ s.title }}</a><small>{% if s.passage %}{{ s.passage }} · {% endif %}{{ s.type }}</small></li>{% endunless %}{% endfor %}{% endcapture %}
+  {% assign more_n = more | split: "<li>" | size | minus: 1 %}
+  {% if more_n > 0 %}
+    <div class="group" id="more-studies">
+      <h3 class="group-h">More studies <span>{{ more_n }}</span></h3>
+      <ul class="list">{{ more }}</ul>
+    </div>
+  {% endif %}
+  <p style="color:var(--muted);font-size:.9rem;margin-top:16px">For every individual topic tag, see <a href="{{ '/topics/' | relative_url }}">Topics</a>.</p>
+</section>
+
+{% assign testaments = "Old,New" | split: "," %}
+<section class="wrap book-section">
+  <h2 class="section-h" id="by-book">By book</h2>
+  {% for t in testaments %}
+    <h3 class="group-h" style="margin-top:20px">{{ t }} Testament</h3>
+    <div class="book-index">
+      {% for b in site.data.books %}{% if b.testament == t %}
+        {% assign n = 0 %}{% for s in studies %}{% if s.books contains b.name %}{% assign n = n | plus: 1 %}{% endif %}{% endfor %}
+        {% if n > 0 %}<a class="book-chip" href="#book-{{ b.name | slugify }}">{{ b.name }} <span>{{ n }}</span></a>{% endif %}
+      {% endif %}{% endfor %}
+    </div>
+  {% endfor %}
+  {% for b in site.data.books %}
+    {% assign list = studies | where_exp: "s", "s.books contains b.name" %}
+    {% if list.size > 0 %}
+    <div class="group" id="book-{{ b.name | slugify }}">
+      <h3 class="group-h">{{ b.name }} <span>{{ list.size }}</span></h3>
+      <ul class="list">
+        {% for s in list %}<li><a href="{{ s.url | relative_url }}">{{ s.title }}</a><small>{% if s.passage %}{{ s.passage }} · {% endif %}{{ s.type }}</small></li>{% endfor %}
+      </ul>
+    </div>
+    {% endif %}
+  {% endfor %}
+</section>
