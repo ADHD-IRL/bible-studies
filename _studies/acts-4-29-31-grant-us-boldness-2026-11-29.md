@@ -48,7 +48,7 @@ This guide helps a leader walk a group through Acts 4:23-31, the first recorded 
 >
 > Acts 4:23-24
 
-> "who by the mouth of Your servant David have said: 'Why did the nations rage, And the people plot vain things? The kings of the earth took their stand, And the rulers were gathered together Against the Lord and against His Christ.'"
+> "who by the mouth of Your servant David have said: 'Why did the nations rage, And the people plot vain things? The kings of the earth took their stand, And the rulers were gathered together Against the LORD and against His Christ.'"
 >
 > Acts 4:25-26
 
