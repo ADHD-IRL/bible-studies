@@ -1,8 +1,8 @@
 ---
 title: "Gideon: Learning to Trust God"
 type: "Topical Study"
-books: ["Judges"]
-references: ["Judges 6:16", "Judges 6:25", "Judges 7:2", "Judges 6:11-12", "Judges 7:3", "Judges 7:18", "Judges 8:33-35", "Judges 6:15", "Judges 7:25", "Judges 6:36-38"]
+books: ["Judges", "Deuteronomy"]
+references: ["Judges 6:16", "Judges 6:25", "Judges 7:2", "Judges 6:11-12", "Judges 7:3", "Judges 7:18", "Judges 8:33-35", "Judges 6:15", "Judges 7:25", "Judges 6:36-38", "Deuteronomy 20:1"]
 topics: ["Trusting God", "Courage", "God Uses Ordinary People", "Faith Over Doubt", "Leadership"]
 testament: "Old"
 summary: "Learning to trust God, especially when you feel weak and inadequate."
@@ -19,4 +19,4 @@ source: "OneDrive: Bible Study/Gideon-Learning to Trust God.docx"
 - **God can use ordinary people to do great things:** "...though I am the least in my father's house, and my clan is the weakest in Manasseh." (Judges 6:15)
 - **A small number with God can do much:** "With the three hundred men who drank from their hands, Gideon subdued the rest of the army of Midian. The others all fled to the Jordan Valley south of Beth-barah." (Judges 7:25)
 - **One can grow from doubt to great faith:** "'If I have found favor in your eyes,' he said, 'let this sign be in my hand: let the fleece on the threshing floor alone be wet with dew, while all the ground be dry.' And God did so that night. He wrung out the fleece, and squeezed a bowlful of water from it." (Judges 6:36-38)
-- **Leaders should be courageous and examples for others to follow:** "... Do not be afraid of them, for the Lord your God is with you." (Judges 6:16)
+- **Leaders should be courageous and examples for others to follow:** "... do not be afraid of them; for the LORD your God is with you ..." (Deuteronomy 20:1)
