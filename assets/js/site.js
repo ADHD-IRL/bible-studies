@@ -1,6 +1,26 @@
 (function () {
   var root = document.documentElement;
 
+  // Study tables: wrap for sideways scrolling, and label each cell so phones can show rows as cards
+  Array.prototype.forEach.call(document.querySelectorAll('.prose table'), function (table) {
+    var wrap = document.createElement('div');
+    wrap.className = 'table-wrap';
+    table.parentNode.insertBefore(wrap, table);
+    wrap.appendChild(table);
+    var heads = Array.prototype.map.call(table.querySelectorAll('thead th'), function (th) {
+      return th.textContent.trim();
+    });
+    var cols = heads.length || (table.rows[0] ? table.rows[0].cells.length : 0);
+    if (cols <= 2) { wrap.classList.add('two-col'); return; }
+    if (!heads.length) return;
+    wrap.classList.add('stack');
+    Array.prototype.forEach.call(table.querySelectorAll('tbody tr'), function (tr) {
+      Array.prototype.forEach.call(tr.cells, function (td, i) {
+        if (heads[i]) td.setAttribute('data-label', heads[i]);
+      });
+    });
+  });
+
   // Menu on small screens
   var toggle = document.querySelector('.nav-toggle');
   var nav = document.getElementById('site-nav');
