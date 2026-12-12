@@ -15,7 +15,7 @@ source: "Daily theme study written with Claude, Dec 2026"
 
 The disciples did not walk into this storm by mistake. Jesus told them, "Let us cross over to the other side" (Mark 4:35), and they obeyed. Then a violent windstorm hit, the boat began to fill with water, and Jesus slept. Many believers know that feeling. They followed Jesus, and the world around them still became unstable and frightening.
 
-This passage moves from one fear to another. The disciples begin terrified of the storm. They end "feared exceedingly" of the One who calmed it (4:41). Mark shows that the cure for panic is not a smaller view of the danger but a larger view of Jesus. When believers see who is in the boat with them, the fear that paralyzes gives way to the fear of the Lord, and that fear brings peace. This leader guide is written for a group of about 60 minutes. It builds on [Overcoming the World]({{ '/studies/john-16-33-overcoming-the-world-2026-12-05/' | relative_url }}) and [Perfect Love]({{ '/studies/1-john-4-16-18-perfect-love-2026-12-11/' | relative_url }}).
+This passage moves from one fear to another. The disciples begin terrified of the storm. They end in awe of the One who calmed it: "they feared exceedingly" (4:41). Mark shows that the cure for panic is not a smaller view of the danger but a larger view of Jesus. When believers see who is in the boat with them, the fear that paralyzes gives way to the fear of the Lord, and that fear brings peace. This leader guide is written for a group of about 60 minutes. It builds on [Overcoming the World]({{ '/studies/john-16-33-overcoming-the-world-2026-12-05/' | relative_url }}) and [Perfect Love]({{ '/studies/1-john-4-16-18-perfect-love-2026-12-11/' | relative_url }}).
 
 ## Session Plan
 
