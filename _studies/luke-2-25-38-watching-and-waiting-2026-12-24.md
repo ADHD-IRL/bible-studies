@@ -13,7 +13,7 @@ source: "Daily theme study written with Claude, Dec 2026"
 
 ## Overview
 
-Forty days after Jesus was born, Joseph and Mary carried Him into the temple in Jerusalem. They were poor, and nobody important noticed them. But two very old people did. Simeon had been told by the Holy Spirit that he would not die until he saw the Lord's Christ. Anna, a widow in her eighties, had spent decades in the temple praying night and day. Both of them had been waiting a long time. On this ordinary morning, their waiting ended in the arms of a baby.
+Forty days after Jesus was born, Joseph and Mary carried Him into the temple in Jerusalem. They were poor, and nobody important noticed them. But two very old people did. Simeon had been told by the Holy Spirit that he would not die until he saw the Lord's Christ. Anna, a widow "of a great age," had spent decades in the temple praying night and day. Both of them had been waiting a long time. On this ordinary day, their waiting ended in the arms of a baby.
 
 This Christmas Eve study is part of the Redeem the Time theme. [Lamps Burning]({{ '/studies/luke-12-35-40-lamps-burning-2026-12-23/' | relative_url }}) called us to be ready for Christ's second coming. Simeon and Anna show what that readiness looked like for the people who waited for His first coming. They did not waste their waiting years. They filled them with worship, prayer and hope, and God kept His word to them. For the shepherds' side of the Christmas story, see [Good Tidings]({{ '/studies/luke-2-8-20-good-tidings-2026-12-15/' | relative_url }}).
 
