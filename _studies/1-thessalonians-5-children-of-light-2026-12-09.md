@@ -45,7 +45,7 @@ source: "OneDrive: Bible Study/Study Guides/My Studies/Study__1_Thessalonians_5_
 >
 > 1 Thessalonians 5:17
 
-> "Now may the God of peace Himself sanctify you entirely; and may your spirit, soul, and body be kept complete, without blame at the coming of our Lord Jesus Christ."
+> "Now may the God of peace Himself sanctify you completely; and may your whole spirit, soul, and body be preserved blameless at the coming of our Lord Jesus Christ."
 >
 > 1 Thessalonians 5:23
 
@@ -90,7 +90,7 @@ The cultural background of the region was dominated by Roman imperial cults, whi
 
 ## Apologetics & Deeper Study
 
-1 Thessalonians 5 is of profound apologetic significance because it offers a clear window into the early Christian hope regarding the Parousia (the second coming of Christ) and the necessity of sanctification. Critics often argue that the New Testament writers were mistaken in their expectations of an imminent return, but this chapter reframes such hope as an ethical catalyst for holy living rather than a failed failed prophecy. By linking the certainty of judgment and salvation to the moral transformation of the believer, Paul demonstrates that Christian theology is not merely speculative but is deeply rooted in a transformative personal relationship with the resurrected Christ. The text serves as a defense against charges of apocalyptic fanaticism by grounding the eschatological outlook in sober, watchful, and community-oriented behavior. It provides a robust framework for understanding how belief in the end times motivates active, compassionate, and stable living in a chaotic world.
+1 Thessalonians 5 is of profound apologetic significance because it offers a clear window into the early Christian hope regarding the Parousia (the second coming of Christ) and the necessity of sanctification. Critics often argue that the New Testament writers were mistaken in their expectations of an imminent return, but this chapter reframes such hope as an ethical catalyst for holy living rather than a failed prophecy. By linking the certainty of judgment and salvation to the moral transformation of the believer, Paul demonstrates that Christian theology is not merely speculative but is deeply rooted in a transformative personal relationship with the resurrected Christ. The text serves as a defense against charges of apocalyptic fanaticism by grounding the eschatological outlook in sober, watchful, and community-oriented behavior. It provides a robust framework for understanding how belief in the end times motivates active, compassionate, and stable living in a chaotic world.
 
 ### Common Objections & Responses
 

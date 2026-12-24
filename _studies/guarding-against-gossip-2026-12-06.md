@@ -122,5 +122,4 @@ The biblical prohibition against gossip is not merely a social rule, but a profo
 ### Recommended Reading
 
 1. War of Words: Getting Your Heart Right Before You Open Your Mouth, Paul David Tripp
-2. The Power of the Tongue, Charles Spurgeon
-3. Respectable Sins: Confronting the Sins We Tolerate, Jerry Bridges
+2. Respectable Sins: Confronting the Sins We Tolerate, Jerry Bridges

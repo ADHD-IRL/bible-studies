@@ -130,4 +130,3 @@ A common challenge is that overlooking wrongdoing seems to excuse injustice or c
 
 1. Proverbs, Michael V. Fox
 2. The Book of Proverbs, Chapters 15-31, Bruce K. Waltke
-3. Forgive and Love Your Enemies, Lynn H. Cohick

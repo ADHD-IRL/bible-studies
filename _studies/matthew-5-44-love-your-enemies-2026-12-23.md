@@ -115,7 +115,7 @@ Challenges commonly ask whether enemy-love is psychologically realistic, whether
 ### Supporting Evidence
 
 1. **Textual witness to Matthew 5:44**
-   Matthew 5:44 is preserved in the manuscript tradition of the Gospel of Matthew, including early Greek witnesses such as Papyrus 64/67 and Codex Sinaiticus. The verse's wording varies slightly among manuscripts in how the commands are arranged or repeated, but the central instruction to love enemies and pray for persecutors is textually well attested. These variants do not materially alter the ethical teaching.
+   Matthew 5:44 is preserved in the manuscript tradition of the Gospel of Matthew, including early Greek witnesses such as Codex Sinaiticus and Codex Vaticanus. Those two copies have a shorter form without "bless those who curse you, do good to those who hate you," but the central instruction to love enemies and pray for persecutors is textually well attested. These variants do not materially alter the ethical teaching.
 
 2. **The argument within Matthew 5:43-48**
    The surrounding passage explains the command rather than leaving it as an isolated slogan. Jesus contrasts ordinary reciprocal affection with the Father's impartial provision of sun and rain (Matthew 5:45-47), then calls disciples to reflect the Father's character (5:48). This context supports the reading that enemy-love means active benevolence grounded in God's goodness, not approval of an enemy's conduct.

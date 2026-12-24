@@ -125,5 +125,4 @@ Critically, this topic defends the biblical claim that God is omnipresent and he
 ### Recommended Reading
 
 1. The Practice of the Presence of God, Brother Lawrence
-2. Nehemiah: The Art of Restoring Broken Walls, Edwin M. Yamauchi
-3. Prayer: Experiencing Awe and Intimacy with God, Timothy Keller
+2. Prayer: Experiencing Awe and Intimacy with God, Timothy Keller

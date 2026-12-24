@@ -21,7 +21,7 @@ Habakkuk 2:3 serves as a pivotal assurance from God to the prophet that His divi
 - Faithful Endurance
 - The Certainty of God's Word
 - Patience in Suffering
-- Eschaotological Expectation
+- Eschatological Expectation
 
 ## Key Scripture Passages
 
@@ -45,7 +45,7 @@ Habakkuk 2:3 serves as a pivotal assurance from God to the prophet that His divi
 >
 > Isaiah 40:31
 
-> "But when the fullness of the time had come, God marks the arrival of the Messiah, sending forth His Son, born of a woman, born under the law."
+> "But when the fullness of the time had come, God sent forth His Son, born of a woman, born under the law."
 >
 > Galatians 4:4
 
@@ -66,7 +66,7 @@ The historical setting of Habakkuk is the period immediately preceding the Babyl
 
 ## Greek & Hebrew Word Study
 
-1. **"chazah" [Hebrew H2377]: "to see, behold, or perceive"**
+1. **"chazon" [Hebrew H2377]: "vision, prophetic revelation"**
    This refers to a prophetic vision or revelation. It implies that the content of the vision is not a human fabrication but a divine sight granted by God.
 
 2. **"mo'ed" [Hebrew H4150]: "an appointed time, season, or assembly"**
@@ -121,5 +121,4 @@ Habakkuk 2:3 serves as a pivotal cornerstone in biblical apologetics, addressing
 ### Recommended Reading
 
 1. The Minor Prophets, Thomas McComiskey
-2. Hard Questions: Answers to Common Objections to the Faith, William Lane Craig
-3. Habakkuk: A Prophetic Encounter, Walter Kaiser
+2. Hard Questions, Real Answers, William Lane Craig

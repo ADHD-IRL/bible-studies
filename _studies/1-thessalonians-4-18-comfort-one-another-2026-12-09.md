@@ -128,4 +128,3 @@ Culturally, the Thessalonians were surrounded by Greco-Roman pagan views on deat
 
 1. The Rapture Question, John F. Walvoord
 2. Thessalonians: The NIV Application Commentary, Michael W. Holmes
-3. Christ's Return: The Hope of the Church, C. Marvin Pate

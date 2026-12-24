@@ -120,6 +120,6 @@ The phrase 'nothing new under the sun' from Ecclesiastes 1:9 serves as a profoun
 
 ### Recommended Reading
 
-1. The Wisdom of Solomon: A Study in Ecclesiastes, Charles Bridges
+1. An Exposition of the Book of Ecclesiastes, Charles Bridges
 2. Ecclesiastes: Why Everything Matters, Philip Graham Ryken
 3. The Abolition of Man, C.S. Lewis

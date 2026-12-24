@@ -126,6 +126,6 @@ The Epistle of Jude serves as a vital polemical defense of the Christian faith, 
 
 ### Recommended Reading
 
-1. The Epistle of Jude: A Commentary, Gene L. Green
-2. Jude: A Commentary on the Greek Text, Peter H. Davids
-3. Contending for the Faith: The Message of Jude, Richard Bauckham
+1. Jude and 2 Peter, Gene L. Green
+2. 2 Peter and Jude: A Handbook on the Greek Text, Peter H. Davids
+3. Jude, 2 Peter (Word Biblical Commentary), Richard Bauckham

@@ -84,7 +84,7 @@ The historical setting of Ephesians is a circular letter written by the Apostle 
 
 ## Apologetics & Deeper Study
 
-Ephesians 4:27, which states, 'nor give place to the devil,' is a pivotal text for Christian spiritual warfare and practical sanctification. It emphasizes the believer's active responsibility in maintaining personal holiness by refusing to provide an 'foothold' or opportunity for demonic influence through unconfessed sin, specifically anger, as contextually defined in the preceding verses. The apologetic significance lies in the biblical balance between recognizing the reality of spiritual warfare and maintaining the believer's moral agency and responsibility. It asserts that while the devil is a real adversary, he is not omnipotent; his influence in a believer's life is often mediated through the doors left open by persistent, unrepentant sin. This passage counters the notion that moral choices have no spiritual consequences and defends the biblical doctrine of the internal conflict within the regenerate soul. By linking behavioral correction, such as honest communication and righteous anger, to spiritual protection, Paul demonstrates that the Christian life requires constant vigilance.
+Ephesians 4:27, which states, 'nor give place to the devil,' is a pivotal text for Christian spiritual warfare and practical sanctification. It emphasizes the believer's active responsibility in maintaining personal holiness by refusing to provide a 'foothold' or opportunity for demonic influence through unconfessed sin, specifically anger, as contextually defined in the preceding verses. The apologetic significance lies in the biblical balance between recognizing the reality of spiritual warfare and maintaining the believer's moral agency and responsibility. It asserts that while the devil is a real adversary, he is not omnipotent; his influence in a believer's life is often mediated through the doors left open by persistent, unrepentant sin. This passage counters the notion that moral choices have no spiritual consequences and defends the biblical doctrine of the internal conflict within the regenerate soul. By linking behavioral correction, such as honest communication and righteous anger, to spiritual protection, Paul demonstrates that the Christian life requires constant vigilance.
 
 ### Common Objections & Responses
 
@@ -121,5 +121,5 @@ Ephesians 4:27, which states, 'nor give place to the devil,' is a pivotal text f
 ### Recommended Reading
 
 1. The Screwtape Letters, C.S. Lewis
-2. Ephesians: The Glory of the Church, James Montgomery Boice
-3. Spiritual Warfare: The Armor of God, Clinton Arnold
+2. Ephesians: The Glory of the Church, Homer A. Kent Jr.
+3. 3 Crucial Questions about Spiritual Warfare, Clinton E. Arnold
