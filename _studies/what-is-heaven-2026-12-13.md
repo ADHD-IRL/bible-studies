@@ -34,7 +34,7 @@ In Scripture, heaven is revealed as the dwelling place of God, a realm distinct 
 >
 > John 14:2
 
-> "I know a man in Christ who fourteen years ago, whether in the body I do not know, or whether out of the body I do not know, God knows, such a one was caught up to the third heaven."
+> "I know a man in Christ who fourteen years ago—whether in the body I do not know, or whether out of the body I do not know, God knows—such a one was caught up to the third heaven."
 >
 > 2 Corinthians 12:2
 
