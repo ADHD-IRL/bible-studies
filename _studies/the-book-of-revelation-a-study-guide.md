@@ -232,7 +232,7 @@ Isaiah 65:20 gives us a remarkable detail: people born during the Millennium wil
 
 Jesus rules from David's throne in Jerusalem as King over the entire world (Luke 1:32-33, Zechariah 14:9). His government is perfect: no corruption, no bad policies, no injustice. Isaiah 2:4 says He will judge between nations and settle disputes. "They will beat their swords into plowshares and their spears into pruning hooks. Nation will not take up sword against nation, nor will they train for war anymore." Military spending goes to zero. Every defense budget becomes a farming budget.
 
-Glorified believers serve as rulers, judges, administrators, and teachers alongside Jesus. In the parable of the talents (Luke 19:17-19), Jesus rewards faithful servants by giving them authority over cities. This is literal! You could be governing a city, overseeing a region, teaching people about God, or managing some aspect of Christ's kingdom. Your faithfulness NOW determines your responsibilities THEN.
+Glorified believers serve as rulers, judges, administrators, and teachers alongside Jesus. In the parable of the minas (Luke 19:17-19), Jesus rewards faithful servants by giving them authority over cities. This is literal! You could be governing a city, overseeing a region, teaching people about God, or managing some aspect of Christ's kingdom. Your faithfulness NOW determines your responsibilities THEN.
 
 **Do People Still Have Free Will? Can They Sin?**
 
