@@ -51,6 +51,42 @@
     });
   }
 
+  // Send a study: by text, through the device's share sheet, by email, or as a copied link
+  var send = document.getElementById('send-study');
+  if (send) {
+    var link = window.location.origin + window.location.pathname;
+    var name = send.dataset.title;
+    if (send.dataset.passage && name.indexOf(send.dataset.passage) === -1) name += ' (' + send.dataset.passage + ')';
+    var body = encodeURIComponent(name + '\n' + link);
+    var note = send.querySelector('.send-note');
+    var part = function (k) { return send.querySelector('[data-send="' + k + '"]'); };
+    var say = function (t) { note.textContent = t; };
+    var ua = navigator.userAgent;
+
+    // Phones, tablets and Macs have a messages app that opens sms: links
+    if (/iPhone|iPad|iPod|Android|Macintosh/.test(ua)) {
+      part('text').href = 'sms:?&body=' + body;
+      part('text').hidden = false;
+    }
+    if (navigator.share) {
+      part('share').hidden = false;
+      part('share').addEventListener('click', function () {
+        navigator.share({ title: name, text: name, url: link }).catch(function (e) {
+          if (e && e.name !== 'AbortError') say('Sharing did not open. Copy the link instead.');
+        });
+      });
+    } else {
+      part('email').href = 'mailto:?subject=' + encodeURIComponent(name) + '&body=' + body;
+      part('email').hidden = false;
+    }
+    part('copy').addEventListener('click', function () {
+      var failed = function () { say(link); };
+      if (!navigator.clipboard) { failed(); return; }
+      navigator.clipboard.writeText(link).then(function () { say('Link copied'); }, failed);
+    });
+    send.hidden = false;
+  }
+
   // Library filters
   var lib = document.getElementById('library');
   if (lib) {

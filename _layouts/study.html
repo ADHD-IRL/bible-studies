@@ -15,6 +15,14 @@ layout: default
         {% if page.testament %}<span>{% if page.testament == "Both" %}Old and New Testament{% else %}{{ page.testament }} Testament{% endif %}</span>{% endif %}
         <span>{{ content | number_of_words | divided_by: 220 | plus: 1 }} min read</span>
       </div>
+      <div class="send" id="send-study" data-title="{{ page.title | strip_html | escape_once }}" data-passage="{{ page.passage | strip_html | escape_once }}" hidden>
+        <span class="send-h">Send this study</span>
+        <a class="send-btn" data-send="text" href="#" hidden>Text it</a>
+        <button class="send-btn" data-send="share" type="button" hidden>More apps</button>
+        <a class="send-btn" data-send="email" href="#" hidden>Email</a>
+        <button class="send-btn" data-send="copy" type="button">Copy link</button>
+        <span class="send-note" role="status" aria-live="polite"></span>
+      </div>
     </div>
   </header>
 

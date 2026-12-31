@@ -172,6 +172,16 @@ img { max-width: 100%; height: auto; }
 .card-passage { display: block; font-size: .85rem; font-weight: 600; color: var(--accent); margin: -2px 0 6px; }
 .lede { font-size: 1.12rem; color: var(--muted); max-width: 720px; margin: 0 0 14px; }
 .study-facts { display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: .85rem; color: var(--muted); }
+.send { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 18px; }
+.send[hidden], .send-btn[hidden] { display: none; }
+.send-h { font-size: .85rem; font-weight: 600; color: var(--muted); margin-right: 4px; }
+.send-btn { display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); color: var(--text); font: 500 .9rem var(--sans); text-decoration: none; cursor: pointer; }
+.send-btn:hover { background: var(--surface-2); }
+.send-btn[data-send="text"] { background: var(--accent); border-color: var(--accent); color: var(--bg); }
+.send-btn[data-send="text"]:hover { filter: brightness(1.08); }
+.send-note { font-size: .85rem; color: var(--muted); overflow-wrap: anywhere; }
+@media (max-width: 560px) { .send-h { flex-basis: 100%; } }
+@media print { .send { display: none; } }
 .study-grid { display: grid; grid-template-columns: 250px minmax(0, 1fr); gap: 40px; padding-top: 32px; padding-bottom: 32px; }
 .study-side { position: sticky; top: 80px; align-self: start; display: grid; gap: 22px; }
 .side-h { font: 600 .75rem var(--sans); letter-spacing: .1em; text-transform: uppercase; color: var(--muted); margin: 0 0 8px; }
