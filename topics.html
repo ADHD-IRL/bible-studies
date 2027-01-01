@@ -3,31 +3,54 @@ layout: default
 title: Topics
 permalink: /topics/
 ---
-{% capture raw %}{% for s in site.studies %}{% for t in s.topics %}{{ t }}|{% endfor %}{% endfor %}{% endcapture %}
-{% assign topics = raw | split: "|" | uniq | sort_natural %}
+{% assign themes = site.data.themes %}
+{% assign st = site.data.study_topics %}
+{% assign studies = site.studies | sort: "title" %}
 <section class="page-head">
   <div class="wrap">
     <h1>Browse by topic</h1>
-    <p>{{ topics | size }} themes across the library. Type to narrow the list.</p>
-    <input class="topic-filter" id="topic-filter" type="search" placeholder="Filter topics" aria-label="Filter topics">
+    <p>{{ themes | size }} topics across {{ studies | size }} studies. Each study sits under one to three topics. To look for a study by book of the Bible instead, see <a href="{{ '/books/' | relative_url }}">Books</a>.</p>
   </div>
 </section>
+
 <section class="wrap">
   <div class="topic-cloud" id="topic-cloud">
-    {% for t in topics %}
-      {% assign n = 0 %}{% for s in site.studies %}{% if s.topics contains t %}{% assign n = n | plus: 1 %}{% endif %}{% endfor %}
-      <a class="topic" href="#{{ t | slugify }}" data-name="{{ t | downcase }}" style="--w: {% if n > 6 %}6{% else %}{{ n }}{% endif %}">{{ t }} <span>{{ n }}</span></a>
+    {% for th in themes %}
+      {% assign n = 0 %}{% for s in studies %}{% assign e = st[s.url] %}{% if e and e.topics contains th.name %}{% assign n = n | plus: 1 %}{% endif %}{% endfor %}
+      <a class="topic" href="#{{ th.name | slugify }}" style="--w: 3">{{ th.name }} <span>{{ n }}</span></a>
     {% endfor %}
   </div>
+
   <div class="topic-groups">
-  {% for t in topics %}
-    {% assign list = site.studies | where_exp: "s", "s.topics contains t" | sort: "title" %}
-    <div class="group" id="{{ t | slugify }}" data-name="{{ t | downcase }}">
-      <h3 class="group-h">{{ t }} <span>{{ list.size }}</span></h3>
-      <ul class="list">
-        {% for s in list %}<li><a href="{{ s.url | relative_url }}">{{ s.title }}</a><small>{% if s.passage %}{{ s.passage }} · {% endif %}{{ s.type }}</small></li>{% endfor %}
-      </ul>
+  {% for th in themes %}
+    {% capture items %}{% for s in studies %}{% assign e = st[s.url] %}{% if e and e.topics contains th.name %}<li><a href="{{ s.url | relative_url }}">{{ s.title }}</a><small>{% if s.passage %}{{ s.passage }} · {% endif %}{{ s.type }}</small></li>{% endif %}{% endfor %}{% endcapture %}
+    {% assign n = items | split: "<li>" | size | minus: 1 %}
+    <div class="group" id="{{ th.name | slugify }}">
+      <h3 class="group-h">{{ th.name }} <span>{{ n }}</span></h3>
+      <p class="group-blurb">{{ th.blurb }}</p>
+      <ul class="list">{{ items }}</ul>
     </div>
   {% endfor %}
+
+  {% capture more %}{% for s in studies %}{% assign e = st[s.url] %}{% unless e and e.topics.size > 0 %}<li><a href="{{ s.url | relative_url }}">{{ s.title }}</a><small>{% if s.passage %}{{ s.passage }} · {% endif %}{{ s.type }}</small></li>{% endunless %}{% endfor %}{% endcapture %}
+  {% assign more_n = more | split: "<li>" | size | minus: 1 %}
+  {% if more_n > 0 %}
+    <div class="group" id="more-studies">
+      <h3 class="group-h">More studies <span>{{ more_n }}</span></h3>
+      <ul class="list">{{ more }}</ul>
+    </div>
+  {% endif %}
   </div>
 </section>
+
+<script>
+  // Old links pointed at a single detailed tag, such as /topics/#grace. Send them to its broad topic.
+  (function () {
+    var map = { {% for th in themes %}{% assign ts = th.name | slugify %}{% for t in th.tags %}{% assign tk = t | slugify %}{% unless tk == ts %}"{{ tk }}": "{{ th.name | slugify }}",{% endunless %}{% endfor %}{% endfor %} "_": "" };
+    var h = decodeURIComponent(window.location.hash.slice(1));
+    if (h && !document.getElementById(h) && map[h]) {
+      var el = document.getElementById(map[h]);
+      if (el) { history.replaceState(null, '', '#' + map[h]); el.scrollIntoView(); }
+    }
+  })();
+</script>

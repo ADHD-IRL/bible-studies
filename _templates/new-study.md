@@ -5,7 +5,7 @@ date: 2026-11-20
 type: "Verse Study"
 books: ["Romans"]
 references: ["Romans 8:28", "Genesis 50:20"]
-topics: ["Providence", "Suffering", "Hope"]
+topics: ["Providence", "Suffering", "Hope"]  # detailed tags; each must be listed under a broad topic in _data/themes.yml
 testament: "Both"
 summary: "One sentence, taken from the study's own opening, that shows on cards and in search."
 source: "Where the original lives, for example OneDrive: Bible Study/My Studies/Romans 8 28.docx"

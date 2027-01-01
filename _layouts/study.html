@@ -40,10 +40,16 @@ layout: default
         <div class="tags">{% for b in page.books %}<a class="tag" href="{{ '/books/' | relative_url }}#{{ b | slugify }}">{{ b }}</a>{% endfor %}</div>
       </section>
       {% endif %}
-      {% if page.topics.size > 0 %}
+      {% assign st = site.data.study_topics[page.url] %}
+      {% if st and st.topics.size > 0 %}{% assign shown = st.topics %}{% else %}
+        {% comment %}Not yet in _data/study_topics.yml: fall back to broad topics that list this study's tags.{% endcomment %}
+        {% assign shown = "" | split: "" %}
+        {% for th in site.data.themes %}{% for t in page.topics %}{% if th.tags contains t %}{% assign shown = shown | push: th.name %}{% break %}{% endif %}{% endfor %}{% endfor %}
+      {% endif %}
+      {% if shown.size > 0 %}
       <section>
         <h2 class="side-h">Topics</h2>
-        <div class="tags">{% for t in page.topics %}<a class="tag tag-topic" href="{{ '/topics/' | relative_url }}#{{ t | slugify }}">{{ t }}</a>{% endfor %}</div>
+        <div class="tags">{% for t in shown limit: 3 %}<a class="tag tag-topic" href="{{ '/topics/' | relative_url }}#{{ t | slugify }}">{{ t }}</a>{% endfor %}</div>
       </section>
       {% endif %}
     </aside>
@@ -54,6 +60,9 @@ layout: default
   </div>
 
   {% assign related = "" | split: "" %}
+  {% if st and st.related.size > 0 %}
+    {% for u in st.related %}{% assign r = site.studies | where: "url", u | first %}{% if r %}{% assign related = related | push: r %}{% endif %}{% endfor %}
+  {% else %}
   {% for s in site.studies %}
     {% if s.url != page.url %}
       {% assign hit = false %}
@@ -62,6 +71,7 @@ layout: default
       {% if hit %}{% assign related = related | push: s %}{% endif %}
     {% endif %}
   {% endfor %}
+  {% endif %}
   {% if related.size > 0 %}
   <section class="wrap related">
     <h2 class="section-h">Keep studying</h2>

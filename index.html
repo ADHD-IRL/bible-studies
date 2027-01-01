@@ -7,8 +7,7 @@ title: Home
 {% assign types = site.studies | group_by: "type" | sort: "name" %}
 {% capture all_books %}{% for s in site.studies %}{% for b in s.books %}{{ b }}|{% endfor %}{% endfor %}{% endcapture %}
 {% assign book_count = all_books | split: "|" | uniq | size %}
-{% capture all_topics %}{% for s in site.studies %}{% for t in s.topics %}{{ t }}|{% endfor %}{% endfor %}{% endcapture %}
-{% assign topic_count = all_topics | split: "|" | uniq | size %}
+{% assign topic_count = site.data.themes | size %}
 
 <section class="hero">
   <div class="wrap">

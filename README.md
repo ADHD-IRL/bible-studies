@@ -7,7 +7,8 @@ A library of Mark's Bible studies, built with Jekyll for GitHub Pages. You can b
 1. Copy `_templates/new-study.md` into `_studies/`.
 2. Rename it in lowercase with hyphens, for example `romans-8-28-2026-11-20.md`. The file name becomes the web address.
 3. Fill in the front matter at the top, then write the study below it in Markdown.
-4. Commit and push. GitHub Pages rebuilds the site in a minute or two.
+4. Run `python3 scripts/topics.py`. It files the study under one to three broad topics and picks its related studies. If it reports a tag that no broad topic lists, add that tag to the right topic in `_data/themes.yml` and run it again. Never add a new broad topic just for one study.
+5. Commit and push. GitHub Pages rebuilds the site in a minute or two.
 
 ### Front matter fields
 
@@ -19,10 +20,16 @@ A library of Mark's Bible studies, built with Jekyll for GitHub Pages. You can b
 | `type` | One of: Verse Study, Topical Study, Group Lesson, Word Study, Prophecy & End Times, Book Overview, Leader Guide |
 | `books` | Books of the Bible it draws on, spelled as in `_data/books.yml` (for example "Psalms", "1 Corinthians") |
 | `references` | Passages, for example "John 3:16" or "Romans 8:28-30". Each one links to NKJV on Bible Gateway |
-| `topics` | Two to five themes in Title Case |
+| `topics` | Two to five detailed tags in Title Case. Visitors never see these as topics: they are search words, and `scripts/topics.py` maps them to broad topics |
 | `testament` | Old, New or Both |
 | `summary` | One sentence shown on cards and in search |
 | `source` | Where the original file lives |
+
+### Topics
+
+The site shows about twenty broad topics, set in `_data/themes.yml`. Each broad topic has a short description and a list of the detailed tags that belong to it. `scripts/topics.py` reads every study's tags, picks the one to three broad topics that fit it best and writes them to `_data/study_topics.yml`, along with three related studies for each page. Don't edit that file by hand.
+
+`python3 scripts/topics.py --check` changes nothing and fails if any study uses an unlisted tag or the topics file is out of date. Run it before every push.
 
 ### Writing tips
 

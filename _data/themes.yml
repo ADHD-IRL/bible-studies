@@ -5,6 +5,8 @@
 - name: "Salvation and Grace"
   blurb: "The gospel, grace, redemption and what Christ accomplished."
   tags:
+    - "Covenantal Fidelity"
+    - "Covenantal Blessing"
     - "Abrahamic Covenant"
     - "Atonement"
     - "Book of Life"
@@ -52,6 +54,7 @@
 - name: "Sin and Repentance"
   blurb: "What sin is, how it works, and turning back to God."
   tags:
+    - "Breaking Negative Patterns"
     - "Anger and Contempt"
     - "Apostasy"
     - "Avoiding Evil"
@@ -104,6 +107,8 @@
 - name: "Identity and New Life"
   blurb: "Who you are in Christ and how God transforms a life."
   tags:
+    - "Galatians 5 Series"
+    - "Romans 12 Series"
     - "Abiding in Christ"
     - "Adoption"
     - "Call to Holiness"
@@ -188,6 +193,7 @@
 - name: "Faith and Trust"
   blurb: "Trusting God, faith that acts, and waiting on Him."
   tags:
+    - "Kingdom of God"
     - "Contending for the Faith"
     - "Dependence on God"
     - "Dependency on the Holy Spirit"
@@ -238,6 +244,7 @@
 - name: "The Holy Spirit and Gifts"
   blurb: "The Spirit's power, fruit and the gifts He gives the church."
   tags:
+    - "Enduring Prophetic Anointing"
     - "Body of Christ"
     - "Dependency on the Holy Spirit"
     - "Divine Empowerment"
@@ -280,6 +287,8 @@
 - name: "Love, Forgiveness and Relationships"
   blurb: "Loving others, forgiving, handling anger and conflict."
   tags:
+    - "Interdependence of Believers"
+    - "Steadfast Loyalty"
     - "Anger"
     - "Anger and Contempt"
     - "Authentic Love"
@@ -389,6 +398,7 @@
 - name: "God's Character and Sovereignty"
   blurb: "Who God is: sovereign, holy, just and faithful."
   tags:
+    - "God's Character"
     - "Apocalyptic Judgment"
     - "Character of God"
     - "Covenant Faithfulness"
@@ -447,6 +457,7 @@
 - name: "End Times and Prophecy"
   blurb: "The rapture, tribulation, Christ's return and Israel in prophecy."
   tags:
+    - "Restoration of Jerusalem"
     - "Apocalyptic Judgment"
     - "Apocalyptic Literature"
     - "Biblical Prophecy"
@@ -531,6 +542,7 @@
 - name: "Obedience and Discipleship"
   blurb: "Following Jesus: obedience, endurance, humility and self-control."
   tags:
+    - "Generosity"
     - "Accountability"
     - "Accountability to God"
     - "Christian Ethics"
@@ -586,6 +598,8 @@
 - name: "Suffering and Hope"
   blurb: "Walking through trials, grief and darkness with hope."
   tags:
+    - "The Paradox of Weakness"
+    - "God's Power in Weakness"
     - "Blessed Hope"
     - "Certainty of Hope"
     - "Divine Comfort"
@@ -631,6 +645,7 @@
 - name: "Bible History and People"
   blurb: "The people, places and events of biblical history."
   tags:
+    - "Significance of the Prophet's Legacy"
     - "Abrahamic Covenant"
     - "Betrayal of Trust"
     - "Cretan Culture"
