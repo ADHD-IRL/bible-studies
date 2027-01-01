@@ -181,6 +181,9 @@ img { max-width: 100%; height: auto; }
 .send-btn[data-send="text"] { background: var(--accent); border-color: var(--accent); color: var(--bg); }
 .send-btn[data-send="text"]:hover { filter: brightness(1.08); }
 .send-note { font-size: 1rem; color: var(--muted); overflow-wrap: anywhere; }
+.handout-actions { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 22px; }
+.prose .send-btn { text-decoration: none; }
+.prose .handout-pdf { background: var(--accent); border-color: var(--accent); color: var(--bg); }
 @media (max-width: 560px) { .send-h { flex-basis: 100%; } }
 @media print { .send { display: none; } }
 .study-grid { display: grid; grid-template-columns: 250px minmax(0, 1fr); gap: 40px; padding-top: 32px; padding-bottom: 32px; }

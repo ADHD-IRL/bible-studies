@@ -17,7 +17,7 @@ A library of Mark's Bible studies, built with Jekyll for GitHub Pages. You can b
 | `title` | The study's title |
 | `passage` | Optional. The main verse or chapter, shown under the title, for example `Romans 8:28` |
 | `date` | Date written, as YYYY-MM-DD (optional) |
-| `type` | One of: Verse Study, Topical Study, Group Lesson, Word Study, Prophecy & End Times, Book Overview, Leader Guide |
+| `type` | One of: Verse Study, Topical Study, Group Lesson, Word Study, Prophecy & End Times, Book Overview, Leader Guide, Handout (a one-page handout, with its PDF in `assets/handouts/`) |
 | `books` | Books of the Bible it draws on, spelled as in `_data/books.yml` (for example "Psalms", "1 Corinthians") |
 | `references` | Passages, for example "John 3:16" or "Romans 8:28-30". Each one links to NKJV on Bible Gateway |
 | `topics` | Two to five detailed tags in Title Case. Visitors never see these as topics: they are search words, and `scripts/topics.py` maps them to broad topics |
